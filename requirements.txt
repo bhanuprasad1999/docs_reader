@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+qdrant-client
+sentence-transformers
+torch --extra-index-url https://download.pytorch.org/whl/cpu
+pypdf
+docx2txt
